@@ -1,1 +1,1 @@
-![snake gif](https://raw.githubusercontent.com/rihanali-dev/rihanali-dev/output/github-contribution-grid-snake-dark.gif)
+![snake gif](https://github.com/rihanali-dev/rihanali-dev/blob/output/github-snake-dark.svg)
